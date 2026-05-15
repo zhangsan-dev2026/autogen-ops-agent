@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 环境变量（包含API密钥，绝对不能上传！）
+.env
+
+# ChromaDB 向量数据库
+chroma_db/
+
+# HuggingFace 模型缓存
+hf_cache/
+
+# 临时文件
+win_ops/tmp_*.py
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

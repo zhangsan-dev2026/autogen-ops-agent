@@ -1,0 +1,5 @@
+pyautogen>=0.7.0
+autogen-agentchat>=0.7.0
+autogen-ext[openai]>=0.7.0
+openai
+python-dotenv
